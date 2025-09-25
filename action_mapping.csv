@@ -1,0 +1,19 @@
+Action_Group,Action_Name,Use_Case,Module,Is_Bulkable,Est_Min_Saved
+CM Data,Machine Policy Retrieval and Evaluation Cycle,Hygiene,Core,TRUE,3
+CM Data,Software Updates Deployment Evaluation Cycle,Hygiene,Patching,TRUE,3
+CM Data,Software Updates Scan Cycle,Hygiene,Patching,TRUE,3
+CM Data,Hardware Inventory Cycle,Hygiene,Core,TRUE,3
+CM Remediation,Remote Software Center,Remediation,Patching,TRUE,3
+CM Remediation,Connect to C$,Remediation,Privileged Access,TRUE,3
+CM Remediation,Add Devices to Collection(s),Remediation,Core,TRUE,4
+CM Remediation,Ping System(s),Troubleshooting,Core,TRUE,2
+CM Remediation,Restart System(s),Remediation,Core,TRUE,3
+CM Remediation,Restart SMS Agent Host Service,Remediation,Core,TRUE,3
+Security Tools,BitLocker Status,Security,Endpoint Insights,FALSE,3
+Security Tools,AD Security Groups,Security,Endpoint Insights,FALSE,3
+Security Tools,LAPS Dashboard,Security,Endpoint Insights,FALSE,3
+EI,Endpoint Insights Dashboard,Visibility,Endpoint Insights,FALSE,3
+EI,Endpoint Insights,Visibility,Endpoint Insights,FALSE,3
+Dashboard,Dashboard,Visibility,Core,FALSE,2
+RSC / Sys Info / Client Info,Client Information,Troubleshooting,Core,FALSE,2
+?,Configure Recast Console Extension,Setup,Core,FALSE,2
